@@ -3,4 +3,4 @@ Storage in this project uses concept of Data Lake to organize files, which is re
 At this moment we have following convention:
 * **Zone: raw**  
   Folder structure: `raw/<source type>/<source>/<schema>/<version>/<date partitioning>/`  
-  Example: [to be provided]  
+  Example: `raw/rest/spotify/album/1/01092021`
