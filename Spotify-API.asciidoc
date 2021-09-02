@@ -1,0 +1,29 @@
+This Wiki Page describes the type of entities we are importing from Spotify API. 
+
+For our project we need the following entities: 
+
+**https://developer.spotify.com/documentation/web-api/reference/#category-albums[Albums API]**  
+
+Get Spotify catalog information for a single or many albums.
+
+See: https://developer.spotify.com/documentation/web-api/reference/#object-artistobject[AlbumsObject]
+
+**https://developer.spotify.com/documentation/web-api/reference/#category-artists[Artist API]**
+
+Get Spotify catalog information for several artists based on their Spotify IDs.
+
+See: https://developer.spotify.com/documentation/web-api/reference/#object-artistobject[ArtistObject]
+
+**https://developer.spotify.com/documentation/web-api/reference/#category-browse[Browse API]**
+
+Get all new releases, all featured playlists, categories, category's playlists, recommendations and recommendation genres.
+
+
+
+**https://developer.spotify.com/documentation/web-api/reference/#category-markets[Market API]**
+
+Get the list of markets where Spotify is available.
+
+**https://developer.spotify.com/documentation/web-api/reference/#category-search[Search API]**
+
+
